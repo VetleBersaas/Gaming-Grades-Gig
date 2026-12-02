@@ -10,6 +10,7 @@ The project uses Python and matplotlib to create multiple different visualizatio
 - Scatterplot: The first attempt, that turned our unreadable due to individual datapoints.
 - Hexbin plot: Helps with displaying concentrations instead of singular datapoints. 
 - Box plot: Is used as a simplified way of showing that the more video games students report playing per week, the lower their average grades are. Confirming the Hexbin plot.
+- Bar plot to visualise the discount amount for the current games.
 - I used colorblind friendly colors inspired by https://www.simplifiedsciencepublishing.com/resources/best-color-palettes-for-scientific-figures-and-data-visualizations. 
 
 ## Preliminary Conclusion

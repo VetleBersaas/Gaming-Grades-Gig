@@ -29,6 +29,18 @@ Open gaming_grades.ipynb in VS Code.
 
 Select a Python kernel and run the notebook cells in order.
 
+## Contribute to this project
+Fork the project to your Github.
+Make your desired changes or additions.
+Commit your changes, including a short description of the changes.
+Submit a pull request where you explain your changes. 
+
+## How to cite this project
+If you utalize this work, please credit the original author and provide a link the the GitHub repository.
+Author: Vetle Bersaas (2026)
+Project: Gaming-Grades-Gig
+GitHub: https://github.com/VetleBersaas/Gaming-Grades-Gig
+
 ## Credits
 Project author: Vetle Bersaas
 
